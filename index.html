@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CMGC Mentor | Transforme sua Realidade</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <style>
+    .gold-gradient {
+      background: linear-gradient(135deg, #FFD700 0%, #D4AF37 50%, #CFB53B 100%);
+    }
+    .text-gold {
+      color: #D4AF37;
+    }
+    .border-gold {
+      border-color: #D4AF37;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-900 text-white min-h-screen flex flex-col">
+  <custom-navbar></custom-navbar>
+
+  <main class="flex-grow">
+ <style>
+  #hero-section {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  @media (max-width: 768px) {
+    #hero-section {
+      background-size: contain;
+      background-position: top;
+      background-color: #000;
+    }
+  }
+</style>
+
+<section 
+  <section 
+  id="hero-section"
+  class="relative flex items-end justify-end h-auto sm:min-h-screen px-6 sm:px-12 py-12"
+  style="background-image: url('hero-bg.png');"
+>
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <div class="relative z-10 mb-8 sm:mb-12 mr-4 sm:mr-12 text-right">
+    <a href="#about" 
+       class="border-2 border-gold text-gold hover:bg-gold hover:text-gray-900 font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 inline-block">
+      Conheça o Método
+    </a>
+  </div>
+</section>
+
+
+    <!-- STATS -->
+    <section class="py-16 bg-gray-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+          <div class="p-6 bg-gray-900 rounded-xl">
+            <div class="text-4xl font-bold text-gold mb-2">20+</div>
+            <div class="text-gray-300">Anos de Experiência</div>
+          </div>
+          <div class="p-6 bg-gray-900 rounded-xl">
+            <div class="text-4xl font-bold text-gold mb-2">€25M+</div>
+            <div class="text-gray-300">Patrimônio Gerado</div>
+          </div>
+          <div class="p-6 bg-gray-900 rounded-xl">
+            <div class="text-4xl font-bold text-gold mb-2">2K+</div>
+            <div class="text-gray-300">Alunos Transformados</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-20 bg-gray-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="relative">
+            <!-- Caminho certo da imagem -->
+            <img src="ebook.png" alt="Coach de Investimentos" class="rounded-xl shadow-2xl border-4 border-gold">
+            <div class="absolute -bottom-6 -right-6 bg-gold text-gray-900 p-4 rounded-lg shadow-lg">
+              <div class="text-xl font-bold">CMGC</div>
+              <div class="text-sm">Especialista em Riqueza</div>
+            </div>
+          </div>
+          <div>
+            <h2 class="text-3xl font-bold mb-6 text-gold">A Mentalidade dos Milionários</h2>
+            <p class="text-gray-300 mb-4 text-lg">
+              De empregado a multimilionário, descobri os princípios que realmente constroem riqueza duradoura.
+            </p>
+            <p class="text-gray-300 mb-6 text-lg">
+              Meu método vai além de números — transformo sua relação com o dinheiro para que você conquiste não apenas independência financeira, mas liberdade de tempo e escolha.
+            </p>
+            <ul class="space-y-3 text-gray-300">
+              <li class="flex items-start"><i data-feather="check-circle" class="text-gold mr-2 mt-1"></i>Reprograme sua mente para atrair riqueza e oportunidades</li>
+              <li class="flex items-start"><i data-feather="check-circle" class="text-gold mr-2 mt-1"></i>Construa prosperidade através de hábitos e foco mental</li>
+              <li class="flex items-start"><i data-feather="check-circle" class="text-gold mr-2 mt-1"></i>Mentalidade vencedora aplicada às finanças</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+<section id="cta" class="py-20 gold-gradient">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-gray-900">
+      Pronto para Transformar seu Futuro Financeiro?
+    </h2>
+
+    <p class="text-xl mb-8 text-gray-800">
+      COMECE HOJE!
+    </p>
+
+    <!-- BOTÃO STRIPE -->
+    <div class="max-w-md mx-auto">
+      <a 
+        href="https://buy.stripe.com/7sYaEY2lp4xcdvAclfgjC0a" 
+        target="_blank"
+        rel="noopener noreferrer"
+        class="block w-full bg-gray-900 hover:bg-gray-800 text-white font-bold py-3 px-6 rounded-full transition duration-300 transform hover:scale-105"
+      >
+        Quero mudar de vida
+      </a>
+    </div>
+
+    <p class="mt-4 text-sm text-gray-700">
+      Por cima daqueles que andam, existem aqueles que voam!
+    </p>
+  </div>
+</section>
+
+  </main>
+
+  <custom-footer></custom-footer>
+
+  <script src="components/navbar.js"></script>
+  <script src="components/footer.js"></script>
+  <script>
+    feather.replace();
+  </script>
+</body>
+</html>
